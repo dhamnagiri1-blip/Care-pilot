@@ -1,0 +1,11 @@
+carepilot-dashboard/
+├─ package.json
+├─ tailwind.config.js
+├─ postcss.config.js
+├─ src/
+│  ├─ App.jsx (the code I provided)
+│  ├─ main.jsx
+│  ├─ index.css
+│  └─ components/  (shadcn wrappers, etc.)
+├─ public/
+├─ next.config.js (if Next) OR vite config if Vite
